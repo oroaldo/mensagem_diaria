@@ -31,3 +31,5 @@ As mensagens são geradas pela IA **:contentReference[oaicite:1]{index=1}**, uti
 - relacionados a atendimento, empatia e trabalho em equipe
 
 Isso permite que cada dia tenha uma **mensagem diferente**, mantendo a comunicação leve e inspiradora.
+
+-- Renomeie config-exemplo.php para config.php e aplique suas configurações
